@@ -11,7 +11,7 @@
 ### Features:
 
 **Multi-flavor support**: development, staging, production
-**Platform compatibility**: Android & iOS
+**Platform compatibility**: Android, iOS & Web
 **Clean Architecture structure**
 
 ## Getting Started 🚀
