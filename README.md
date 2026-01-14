@@ -16,6 +16,15 @@
 
 ## Getting Started 🚀
 
+### How to obtain and use API Token 🔑
+
+This project interacts with the Todoist API. To use the app, you need to obtain an API token:
+
+1.  Go to the [Todoist Developer Console](https://developer.todoist.com/appconsole.html).
+2.  Log in with your Todoist account.
+3.  In the "App management" section, find your **API token**.
+4.  Copy the token and inject it into your `.env` files as `API_TOKEN`.
+
 ### Project Setup
  Create an .env file in the root directory for each environment by referring to the provided example [here](env.example). Ensure that you generate the necessary environment variables as specified in the example to enable the usage of all available configurations as listed below.
  
